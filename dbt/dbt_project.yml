@@ -1,0 +1,33 @@
+name: 'revenue_forecasting'
+version: '1.0.0'
+config-version: 2
+
+profile: 'revenue_forecasting'   # <-- ADD THIS LINE
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+macro-paths: ["macros"]
+
+target-path: "target"
+clean-targets:
+    - "target"
+    - "dbt_packages"
+
+seeds:
+  +quote_columns: false
+  revenue_forecasting:
+    raw_gtm_leads:
+      +column_types:
+        lead_to_trial_days: int
+        trial_to_paid_days: int
+        acv: int
+      +nullstr: 'NULL'
+
+models:
+  revenue_forecasting:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

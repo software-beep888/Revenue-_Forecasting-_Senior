@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: monthly_gtm_metrics
+    columns:
+      - name: month
+        tests:
+          - unique
+          - not_null
+      - name: total_leads
+        tests:
+          - not_null

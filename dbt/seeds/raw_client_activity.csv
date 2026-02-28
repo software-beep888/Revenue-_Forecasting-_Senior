@@ -1,0 +1,7 @@
+client_id,subscription_tier,monthly_rev,client_since_days,last_login_days_ago,support_interactions,feature_usage_score,payment_status,contract_renewal_days
+client_001,enterprise,5000,120,2,3,85,active,60
+client_002,premium,1500,90,15,7,45,active,30
+client_003,starter,500,180,1,1,92,active,120
+client_004,enterprise,8000,365,45,12,30,payment_failed,15
+client_005,premium,2000,210,7,4,78,active,90
+client_006,starter,500,60,30,5,50,active,10

@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.env
+.venv/
+ENV/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+**/.ipynb_checkpoints/
+*.nbconvert.ipynb
+*.nbconvert.html
+
+# dbt artifacts and logs (generated during runs)
+target/
+dbt_modules/
+dbt_packages/
+logs/
+dbt.log
+
+# dbt profiles (contains credentials – never commit)
+profiles.yml
+!profiles.yml.example   # keep the example
+
+# IDE settings
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs and outputs (general)
+*.log
+*.out
+*.err
+output/
+
+# Streamlit secrets (if you use them)
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Large data files – add patterns for any files you don't want to commit
+# For example, if you later generate large CSVs:
+# data/*.csv
+# dbt/seeds/*.csv
+#
+# But if you want to keep the sample data (as shown in your structure),
+# you can either:
+#   - remove the above lines, or
+#   - add exceptions like !data/sample_historical_mrr.csv
+
+# Note: The sample CSV files you listed are likely small and should be committed.
+# If you ever add large datasets, you can uncomment the lines above and
+# add specific exceptions for the files you need to keep.

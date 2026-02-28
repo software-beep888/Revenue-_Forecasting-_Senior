@@ -1,0 +1,7 @@
+date,lead_id,lead_source,lead_to_trial_days,trial_to_paid_days,is_paid_conversion,acv,marketing_channel,sales_owner,deal_stage
+2024-01-01,lead_001,organic,7,14,TRUE,5000,content_marketing,sales_rep_1,won
+2024-01-02,lead_002,paid_social,,,FALSE,0,social_ads,sales_rep_2,disqualified
+2024-01-03,lead_003,referral,5,10,TRUE,7500,referral_program,sales_rep_1,won
+2024-01-04,lead_004,direct,3,,FALSE,0,direct_traffic,sales_rep_3,proposal
+2024-01-05,lead_005,organic,10,21,TRUE,6000,content_marketing,sales_rep_2,won
+2024-01-06,lead_006,event,14,,FALSE,0,events,sales_rep_1,negotiation

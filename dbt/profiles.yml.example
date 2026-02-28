@@ -1,0 +1,7 @@
+revenue_forecasting:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: revenue_forecasting.duckdb
+      threads: 1
